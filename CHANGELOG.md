@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.5](https://github.com/datum-cloud/agents.datum.net/compare/v0.3.4...v0.3.5) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** resolve the transitive dompurify copy at 3.5.1 ([81b42b4](https://github.com/datum-cloud/agents.datum.net/commit/81b42b4cce56a2d2ce8404f6b35ac90ca460f851))
+* **deps:** resolve the transitive dompurify copy at 3.5.1 ([7df1fa7](https://github.com/datum-cloud/agents.datum.net/commit/7df1fa75494c15ed050054c5eab751c0bebdb33a))
+
 ## [0.3.4](https://github.com/datum-cloud/agents.datum.net/compare/v0.3.3...v0.3.4) (2026-12-05)
 
 
