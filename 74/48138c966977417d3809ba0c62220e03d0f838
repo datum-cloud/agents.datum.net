@@ -1,0 +1,22 @@
+.github/workflows/ci.yml
+  h_c7951bc64db670 32,51,67,84,102
+.github/workflows/skill-index.yml
+  h_c7951bc64db670 18
+.nvmrc
+  h_c7951bc64db670 1
+.tool-versions
+  h_c7951bc64db670 1
+Dockerfile
+  h_c7951bc64db670 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7448138c966977417d3809ba0c62220e03d0f838",
+  "prompts": {},
+  "humans": {
+    "h_c7951bc64db670": {
+      "author": "AriaEdo <aria.edo@gmail.com>"
+    }
+  }
+}
