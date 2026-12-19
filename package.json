@@ -74,6 +74,7 @@
     "isomorphic-dompurify": {
       "dompurify": "^3.5.1"
     },
+    "minimatch@11": "^11.0.10",
     "react-router-hono-server": {
       "@hono/node-server": "^2.1.13"
     }
