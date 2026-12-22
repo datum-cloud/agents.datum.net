@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.6](https://github.com/datum-cloud/agents.datum.net/compare/v0.3.5...v0.3.6) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update vulnerable minimatch 11 copy ([d058fc0](https://github.com/datum-cloud/agents.datum.net/commit/d058fc0a15758e73e077d5b4100bb1503fe70f58))
+* **deps:** update vulnerable minimatch 11 copy ([3eb57af](https://github.com/datum-cloud/agents.datum.net/commit/3eb57af111a6a91f43ec62b51e2216fd82a27f99))
+* **skills:** regenerate the agent skills index ([864e9dd](https://github.com/datum-cloud/agents.datum.net/commit/864e9dde604e58af488c487d91c89d419280bb51))
+* **skills:** regenerate the agent skills index ([0b9fa25](https://github.com/datum-cloud/agents.datum.net/commit/0b9fa25f1dd030b11b4bf723bbb1f77578474354))
+
 ## [0.3.5](https://github.com/datum-cloud/agents.datum.net/compare/v0.3.4...v0.3.5) (2026-12-07)
 
 
